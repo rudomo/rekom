@@ -18,7 +18,7 @@
 /resources/js/routes
 /resources/js/wayfinder
 /vendor
-/ms-patch
+/patch
 /ms-test
 vite.config.ts.unused
 .DS_Store
