@@ -1,11 +1,23 @@
 diff --git a/public_html/css/app-saas.min.css b/public_html/css/app-saas.min.css
-index 6391f21..d9d4e45 100644
+index 7c3d0f6..d9d4e45 100644
 --- a/public_html/css/app-saas.min.css
 +++ b/public_html/css/app-saas.min.css
-@@ -24374,3 +24374,13 @@ body.authentication-bg {
-   background-size: 100% auto;
-   background-attachment: fixed;
- }
+@@ -24364,4 +24364,23 @@ input[type="checkbox"]+label {
+ 
+ label.form-check-label {
+   cursor: pointer !important;
+-}
+\ No newline at end of file
++}
++
++/* Login page background: full screen width, anchored to bottom */
++body.authentication-bg {
++  background-color: #c2c8b3;
++  background-repeat: no-repeat;
++  background-position: center bottom;
++  background-size: 100% auto;
++  background-attachment: fixed;
++}
 +
 +/* Content pages: topbar color band on top, image full width at bottom */
 +body.show {

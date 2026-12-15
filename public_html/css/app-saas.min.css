@@ -19,6 +19,7 @@
   /* --ct-menu-item-padding-y: 12px; */
   /* --ct-menu-condensed-link-bg: #727cf5; */
   --ct-menu-condensed-link-bg: #FE4141;
+  --ct-bg-new-green: #113F12;
   --ct-footer-height: 60px;
   --ct-theme-card-border-width: 0px;
 }
@@ -17611,7 +17612,7 @@ html[data-layout-mode="detached"]:not([data-layout="topnav"])[data-sidenav-size=
 /* } */
 
 .navbar-custom {
-  background: var(--ct-topbar-bg);
+  background: var(--ct-bg-new-green);
   /* background-image: url("../images/bg-tile.png"); */
   /* opacity: 0.6; */
   /* -webkit-box-shadow: var(--ct-box-shadow); */
@@ -17995,7 +17996,8 @@ html[data-bs-theme="dark"] #light-dark-mode .ri-moon-line::before {
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
-    color: var(--ct-white);
+    /* color: var(--ct-white); */
+    color: var(--ct-bg-new-green);
     /* text-transform: uppercase; */
   }
 }
@@ -24364,4 +24366,23 @@ input[type="checkbox"]+label {
 
 label.form-check-label {
   cursor: pointer !important;
+}
+
+/* Login page background: full screen width, anchored to bottom */
+body.authentication-bg {
+  background-color: #c2c8b3;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% auto;
+  background-attachment: fixed;
+}
+
+/* Content pages: topbar color band on top, image full width at bottom */
+body.show {
+  background-color: #c2c8b3;
+  background-image: linear-gradient(var(--ct-topbar-bg), var(--ct-topbar-bg)), url("../images/BG.jpeg");
+  background-repeat: repeat-x, no-repeat;
+  background-position: center top, center bottom;
+  background-size: 100% var(--ct-topbar-height), 100% auto;
+  background-attachment: fixed;
 }

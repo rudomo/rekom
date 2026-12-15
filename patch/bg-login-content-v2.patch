@@ -1,0 +1,31 @@
+diff --git a/public_html/css/app-saas.min.css b/public_html/css/app-saas.min.css
+index 7c3d0f6..0effae3 100644
+--- a/public_html/css/app-saas.min.css
++++ b/public_html/css/app-saas.min.css
+@@ -24364,4 +24364,24 @@ input[type="checkbox"]+label {
+ 
+ label.form-check-label {
+   cursor: pointer !important;
+-}
+\ No newline at end of file
++}
++
++/* Login page background: full screen width, anchored to bottom */
++body.authentication-bg {
++  background-color: #c2c8b3;
++  background-repeat: no-repeat;
++  background-position: center bottom;
++  background-size: 100% auto;
++  background-attachment: fixed;
++}
++
++/* Content pages: topbar color band (topbar + page title) above the image,
++   image full width anchored to bottom */
++body.show {
++  background-color: #c2c8b3;
++  background-image: linear-gradient(var(--ct-topbar-bg), var(--ct-topbar-bg)), url("../images/BG.jpeg");
++  background-repeat: repeat-x, no-repeat;
++  background-position: center top, center bottom;
++  background-size: 100% calc(var(--ct-topbar-height) + 75px), 100% auto;
++  background-attachment: scroll, fixed;
++}
